@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1784722237182,
+      "tag": "0000_confused_cardiac",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1784775366422,
+      "tag": "0001_broad_lilith",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1784776639063,
+      "tag": "0002_boring_human_torch",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1784778565287,
+      "tag": "0003_brave_tiger_shark",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1784785393833,
+      "tag": "0004_familiar_titanium_man",
+      "breakpoints": true
+    }
+  ]
+}
